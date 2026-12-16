@@ -33,14 +33,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/bigbinary/neeto-hotkeys.git"
+    "url": "git+https://github.com/neetozone/neeto-hotkeys.git"
   },
   "author": "BigBinary",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/bigbinary/neeto-hotkeys/issues"
+    "url": "https://github.com/neetozone/neeto-hotkeys/issues"
   },
-  "homepage": "https://github.com/bigbinary/neeto-hotkeys#readme",
+  "homepage": "https://github.com/neetozone/neeto-hotkeys#readme",
   "dependencies": {},
   "devDependencies": {
     "@babel/core": "7.29.6",
