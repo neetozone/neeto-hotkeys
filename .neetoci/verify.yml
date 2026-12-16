@@ -9,7 +9,7 @@ plan: standard-2
 global_job_config:
   prologue:
     commands:
-      - neetoci-version node 22.13
+      - neetoci-version node 26.15.0
       - checkout
       - cache restore
       - yarn install --frozen-lockfile
