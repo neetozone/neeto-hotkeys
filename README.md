@@ -1,4 +1,4 @@
-# @bigbinary/neeto-hotkeys
+# @neetohq/neeto-hotkeys
 
 The `neeto-hotkeys` package provides the `useHotKeys` hook, a versatile utility
 for managing hotkeys in an application. This hook allows you to define specific
@@ -9,7 +9,7 @@ you to execute actions in response to keyboard input.
 ## Installation
 
 ```zsh
-yarn add @bigbinary/neeto-hotkeys
+yarn add @neetohq/neeto-hotkeys
 ```
 
 ### Arguments that the `useHotKeys` hook accepts:
@@ -75,7 +75,7 @@ Following illustrates the usage of `useHotKeys` hook in implementing shortcut
 for Sidebar opening.
 
 ```jsx
-import useHotKeys from "@bigbinary/neeto-hotkeys";
+import useHotKeys from "@neetohq/neeto-hotkeys";
 
 // openSidebar function will only be called if the user is focused inside the textarea and performs the key combination.
 const ref = useHotKeys("command+shift+r", openSidebar, {

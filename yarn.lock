@@ -1037,14 +1037,14 @@
     ramda "^0.29.0"
 
 "@bigbinary/eslint-plugin-neeto@^1.1.14":
-  version "1.1.37"
-  resolved "https://registry.yarnpkg.com/@bigbinary/eslint-plugin-neeto/-/eslint-plugin-neeto-1.1.37.tgz#f59e1c7241304da018de57ce33395adbebba1ad2"
-  integrity sha512-plsIN8qM0eCM+mPojZOGnsh8S1TVwtoS9mR0DeqkyPPHcDoy8pFlUnz4Md2ub+bwCXdyjJ2Rw3AtxqcDI6iTBw==
+  version "1.13.2"
+  resolved "https://registry.yarnpkg.com/@bigbinary/eslint-plugin-neeto/-/eslint-plugin-neeto-1.13.2.tgz#02f968e1651ee87cde26d989722e366ad928755f"
+  integrity sha512-QiN7NSkRkj3dFFU9JfFoEjsU24B+ji3GkN0yFh3S4aAB3BQqA2aC7f4v33MmOmNPnuDrxAFh23lQJ0Ww2dR5pQ==
 
 "@bigbinary/neeto-cist@^1.0.4":
-  version "1.0.5"
-  resolved "https://registry.yarnpkg.com/@bigbinary/neeto-cist/-/neeto-cist-1.0.5.tgz#726e13f9bacb67d407532be51469dadf05bcf55a"
-  integrity sha512-XCpCLhu7lw2A978YlkgWs32gGISmRT039WPYlLSbOe1fmIecyQetS1VijE4fOfvhYbMzIvD2dsMRO2XsZ7xoUQ==
+  version "1.0.17"
+  resolved "https://registry.yarnpkg.com/@bigbinary/neeto-cist/-/neeto-cist-1.0.17.tgz#bcdedc78825a1bbbe462ea14ffd74642c956362f"
+  integrity sha512-A0SgQFZYZKLyj6ygnc/yU1UST7PSAC6Qg44guOzyFnwmc3ZqvBBETXNkYxctg7A54nfpE67MQaF3iNovX2vnZw==
 
 "@bigbinary/neeto-commons-frontend@3.0.1":
   version "3.0.1"
@@ -1150,6 +1150,11 @@
   dependencies:
     "@jridgewell/resolve-uri" "^3.1.0"
     "@jridgewell/sourcemap-codec" "^1.4.14"
+
+"@neetohq/neeto-cist@npm:@bigbinary/neeto-cist@^1.0.4":
+  version "1.0.17"
+  resolved "https://registry.yarnpkg.com/@bigbinary/neeto-cist/-/neeto-cist-1.0.17.tgz#bcdedc78825a1bbbe462ea14ffd74642c956362f"
+  integrity sha512-A0SgQFZYZKLyj6ygnc/yU1UST7PSAC6Qg44guOzyFnwmc3ZqvBBETXNkYxctg7A54nfpE67MQaF3iNovX2vnZw==
 
 "@nicolo-ribaudo/eslint-scope-5-internals@5.1.1-v1":
   version "5.1.1-v1"
