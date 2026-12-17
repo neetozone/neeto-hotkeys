@@ -1083,33 +1083,28 @@
     "@jridgewell/resolve-uri" "^3.1.0"
     "@jridgewell/sourcemap-codec" "^1.4.14"
 
-"@neetohq/babel-preset-neeto@10.0.0":
-  version "10.0.0"
-  resolved "https://registry.yarnpkg.com/@neetohq/babel-preset-neeto/-/babel-preset-neeto-10.0.0.tgz#e623a50d839245521b26dedc3eafdae47aa3e13d"
-  integrity sha512-puRsMEeB476VKSQ+v4DSWgX7ckQouuncLCxMW3BsgxMgZlAZRtLYP43ikNAbweKcHKOU9KAwX0UslcIEv9reyA==
+"@neetohq/babel-preset-neeto@10.0.1":
+  version "10.0.1"
+  resolved "https://registry.yarnpkg.com/@neetohq/babel-preset-neeto/-/babel-preset-neeto-10.0.1.tgz#5ee7edcf04bc71e619de965157b4147216ca260d"
+  integrity sha512-hjsbqxz1o1AZ9i2gQGEgd9A2aXiiHJDCBbpjUMs9mKLuSUxI+ANpPQ4YG19U1i1atxrrQTg7Y/HySEk3OpMaQQ==
   dependencies:
-    "@neetohq/neeto-cist" "npm:@bigbinary/neeto-cist@^1.0.4"
+    "@neetohq/neeto-cist" "10.0.0"
     ramda "^0.29.0"
 
-"@neetohq/eslint-plugin-neeto@10.0.0":
-  version "10.0.0"
-  resolved "https://registry.yarnpkg.com/@neetohq/eslint-plugin-neeto/-/eslint-plugin-neeto-10.0.0.tgz#c032c0e23fea139b3f594a003a3e2e92370187e1"
-  integrity sha512-EUhy/ur/gU48+zYFn5Vt28GtIyhA+8ygzPnYi92j4EeZt4fF/2Vp0LBW1XqM0pWxQEVIXIVdi97pM2CRmHGydg==
+"@neetohq/eslint-plugin-neeto@10.0.3":
+  version "10.0.3"
+  resolved "https://registry.yarnpkg.com/@neetohq/eslint-plugin-neeto/-/eslint-plugin-neeto-10.0.3.tgz#23edd70a779551cb3dc593a5893e83492323534f"
+  integrity sha512-/QLh59Bw6yQwwQoltyPErBdS1AsG+R7Ln/pGiNK4MiF1KTKFD5siaUnu2KB/5InoJvpBfrtZ/FMeWHGkpcc7Yw==
 
 "@neetohq/neeto-cist@10.0.0":
   version "10.0.0"
   resolved "https://registry.yarnpkg.com/@neetohq/neeto-cist/-/neeto-cist-10.0.0.tgz#b3dfd812af5517b915ae6527650d695fcb0d3426"
   integrity sha512-t6N1QWvoR4wx7lAtzU04QhcqW+t1Lvow7/OGwkt0MV988ksu7z5UP+v1pDZBbn7vl4gsrmhZnInzdjoE4YIV8Q==
 
-"@neetohq/neeto-cist@npm:@bigbinary/neeto-cist@^1.0.4":
-  version "1.0.17"
-  resolved "https://registry.yarnpkg.com/@bigbinary/neeto-cist/-/neeto-cist-1.0.17.tgz#bcdedc78825a1bbbe462ea14ffd74642c956362f"
-  integrity sha512-A0SgQFZYZKLyj6ygnc/yU1UST7PSAC6Qg44guOzyFnwmc3ZqvBBETXNkYxctg7A54nfpE67MQaF3iNovX2vnZw==
-
-"@neetohq/neeto-commons-frontend@10.0.1":
-  version "10.0.1"
-  resolved "https://registry.yarnpkg.com/@neetohq/neeto-commons-frontend/-/neeto-commons-frontend-10.0.1.tgz#bd831344c66c254bd3b4ae62c48546eff44d6f77"
-  integrity sha512-RaymrYMZxIb3yJYNjga9lfU57Xe2eO30IdguZuMnjhR+MwYU9Nh6Q07PLDptSFEq+jF0tW+IB63T6z38AR5qkw==
+"@neetohq/neeto-commons-frontend@10.0.5":
+  version "10.0.5"
+  resolved "https://registry.yarnpkg.com/@neetohq/neeto-commons-frontend/-/neeto-commons-frontend-10.0.5.tgz#b84ef42bffb935e2138c329a8048a647c15ee61f"
+  integrity sha512-gqLsWfaBVUeoSMRx3T8+DaTr0MkIb4LN8hhdg5TBofgZc0mFxWj7N+jUFIFdg8OOuoVN+YDDNkDuDrHq4qnYuQ==
   dependencies:
     "@eslint/compat" "^2.1.1"
     "@eslint/eslintrc" "^3.3.1"
