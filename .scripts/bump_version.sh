@@ -21,7 +21,7 @@ bump_package() {
   yarn version --"$VERSION_LABEL" --no-git-tag-version
   : "${NPM_TOKEN:?is not set. Add it as a NeetoCI variable}"
   (
-    export NEETOHQ_NPM_READ_TOKEN="$NPM_TOKEN"
+    export NEETOHQ_NPM_TOKEN="$NPM_TOKEN"
     bash "$(git rev-parse --show-toplevel)/.scripts/stage_and_approve.sh"
   )
 }
