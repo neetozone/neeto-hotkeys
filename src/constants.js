@@ -18,7 +18,7 @@ export const MAC_TO_WINDOWS_KEYS_MAP = {
   delete: "backspace",
 };
 
-// eslint-disable-next-line @bigbinary/neeto/hard-coded-strings-should-be-localized
+// eslint-disable-next-line @neetohq/neeto/hard-coded-strings-should-be-localized
 export const OS = { mac: "OS X", windows: "Windows" };
 
 export const KEY_NAMES = { delete: "delete", backspace: "backspace" };

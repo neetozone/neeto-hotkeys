@@ -50,25 +50,25 @@
         "src/*"
       ],
       "neetoui": [
-        "node_modules/@bigbinary/neetoui"
+        "node_modules/@neetohq/neetoui"
       ],
       "neetoui/*": [
-        "node_modules/@bigbinary/neetoui/*"
+        "node_modules/@neetohq/neetoui/*"
       ],
       "neetocommons": [
-        "node_modules/@bigbinary/neeto-commons-frontend"
+        "node_modules/@neetohq/neeto-commons-frontend"
       ],
       "neetocommons/*": [
-        "node_modules/@bigbinary/neeto-commons-frontend/*"
+        "node_modules/@neetohq/neeto-commons-frontend/*"
       ],
       "neetoteam": [
-        "node_modules/@bigbinary/neeto-team-members-frontend"
+        "node_modules/@neetohq/neeto-team-members-frontend"
       ],
       "neetofilters": [
-        "node_modules/@bigbinary/neeto-filters-frontend"
+        "node_modules/@neetohq/neeto-filters-frontend"
       ],
       "neetomolecules/*": [
-        "node_modules/@bigbinary/neeto-molecules/types/*"
+        "node_modules/@neetohq/neeto-molecules/types/*"
       ],
       // You can add custom project specific paths below this comment
       "common": [
