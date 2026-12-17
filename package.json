@@ -1,6 +1,6 @@
 {
   "name": "@neetohq/neeto-hotkeys",
-  "version": "10.0.1",
+  "version": "10.0.2",
   "description": "React hook for handling keyboard shortcuts, offering a customizable and platform-aware solution, supporting global and scoped modes.",
   "exports": {
     ".": {
