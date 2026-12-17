@@ -19,8 +19,11 @@ bump_package() {
   yarn build
   yarn config set version-tag-prefix "v"
   yarn version --"$VERSION_LABEL" --no-git-tag-version
-  echo "//registry.npmjs.org/:_authToken=${NPM_TOKEN:?is not set. Add it as a NeetoCI variable}" >~/.npmrc
-  bash "$(git rev-parse --show-toplevel)/.scripts/stage_and_approve.sh"
+  : "${NPM_TOKEN:?is not set. Add it as a NeetoCI variable}"
+  (
+    export NEETOHQ_NPM_READ_TOKEN="$NPM_TOKEN"
+    bash "$(git rev-parse --show-toplevel)/.scripts/stage_and_approve.sh"
+  )
 }
 
 raise_pr() {
